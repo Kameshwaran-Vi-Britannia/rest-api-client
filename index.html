@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Explorer - REST API Client</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#products">Skip to products</a>
+
+  <header class="topbar">
+    <h1>Product Explorer</h1>
+    <button type="button" id="cart-toggle" class="btn" aria-expanded="false" aria-controls="cart-panel">
+      Cart (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <main>
+    <div id="error-banner" class="banner" role="alert" hidden>
+      <p id="error-message"></p>
+      <button type="button" id="retry-btn" class="btn">Retry</button>
+    </div>
+
+    <section class="controls" aria-label="Search and sort">
+      <div class="field">
+        <label for="search">Search products</label>
+        <input type="search" id="search" placeholder="Type to filter by title" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="sort">Sort by</label>
+        <select id="sort">
+          <option value="default">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="rating">Top rated</option>
+          <option value="name">Name A to Z</option>
+        </select>
+      </div>
+    </section>
+
+    <div id="tabs" class="tabs" role="group" aria-label="Categories"></div>
+
+    <p id="results-status" class="status" aria-live="polite"></p>
+
+    <ul id="products" class="product-grid"></ul>
+  </main>
+
+  <aside id="cart-panel" class="cart" aria-labelledby="cart-title" hidden>
+    <h2 id="cart-title">Your cart</h2>
+    <ul id="cart-items" class="cart-items"></ul>
+    <p class="cart-total">Total: <strong id="cart-total">$0.00</strong></p>
+    <button type="button" id="clear-cart" class="btn btn-secondary">Clear cart</button>
+  </aside>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
