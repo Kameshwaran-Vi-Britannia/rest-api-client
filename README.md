@@ -4,8 +4,7 @@ A product explorer that fetches live data from the public
 [FakeStoreAPI](https://fakestoreapi.com/products), then filters, sorts and
 caches state in the browser. Plain ES6+ modules, no frameworks, no build step.
 
-**Live demo:** TODO add your GitHub Pages link here
-
+**Live demo:** https://kameshwaran-vi-britannia.github.io/rest-api-client/
 ## Files
 
 ```
@@ -51,4 +50,10 @@ Then open http://localhost:8000. On GitHub, turn on **Settings > Pages** and the
 
 ## Screenshots
 
-TODO add 3 screenshots from your live page (loaded products, filtered/sorted, cart open).
+| Products loaded | Filtered and sorted |
+|---|---|
+| ![Products loaded](docs/screenshots/products.png) | ![Filtered and sorted](docs/screenshots/filtered.png) |
+
+| Cart open | Error banner |
+|---|---|
+| ![Cart open](docs/screenshots/cart.png) | ![Error banner](docs/screenshots/error.png) |
