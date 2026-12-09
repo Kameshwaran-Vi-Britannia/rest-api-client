@@ -52,7 +52,7 @@ Then open http://localhost:8000. On GitHub, turn on **Settings > Pages** and the
 
 | Products loaded | Filtered and sorted |
 |---|---|
-| ![Products loaded](docs/screenshots/products.png) | ![Filtered and sorted](docs/screenshots/filtered.png) |
+| ![Products loaded](docs/products.png) | ![Filtered and sorted](docs/screenshots/filtered.png) |
 
 | Cart open | Error banner |
 |---|---|
